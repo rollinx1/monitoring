@@ -1,0 +1,23 @@
+[project]
+name = "watcher"
+version = "0.1.0"
+description = "Stealth web monitoring tool"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright",
+    "beautifulsoup4",
+    "lxml",
+    "fastapi",
+    "uvicorn",
+]
+
+[project.scripts]
+watcher = "watcher.cli:main"
+
+
+[tool.setuptools.packages.find]
+include = ["watcher*"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
